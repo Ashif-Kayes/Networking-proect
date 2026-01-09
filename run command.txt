@@ -1,0 +1,3 @@
+cd "d:\Networking lab project"
+.\.venv\Scripts\activate
+python dns_gui.py
